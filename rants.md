@@ -16,7 +16,7 @@ What this means: Most customers placed exactly 1 order. Only a very small percen
 - in the year 2018, most sales were made in May - $984,371.59
 
 - After May 2018, there seems to be a decline in sales
-- 2017 seems like their best year so far
+- 2018 seems like their best year so far
 
 - TOP CITY = São Paulo Dominates Everything - by 70%
 - FOLLOWED BY: Rio De Janeiro
