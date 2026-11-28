@@ -1,0 +1,32 @@
+We're gonna visualize stuff now in power bi, using the infamous Brazil_olist dataset.
+
+- First, we start with the total_revenue, we'll use DAX for this.
+- Here is the DAX: 
+- total_revenue = CALCULATE(
+    SUM('brazil_shop_sales sales_summary'[price]),
+    'brazil_shop_sales sales_summary'[order_status] IN {"delivered", "invoiced"}
+)  
+
+- We also did the total_orders DAX calc -- see the power bi file for the code.
+- AOV calc also was done. 
+- I used card visual for the three. We still have net revenue, total customers and so on
+- 
+- Total_Freight_Value = CALCULATE(
+    SUM('brazil_shop_sales sales_summary'[freight_value]),
+    'brazil_shop_sales sales_summary'[order_status] IN {"delivered", "invoiced"}
+)
+
+- i did this total freight value so we can get the net revenue, net rev = total rev - total freight val
+- also, i did the total customers own.
+
+- Next, i want to look at yearly sales (2016, 17, 18). 3 yrs.
+- i am thinking of using both line chart and stacked bar chart for this, perhaps, i should try both and compare
+- i also created a new column called "Year". This pulls the year from the order_purchase_timestamp colunm. 
+- This is neater
+
+- So i created a line chart to look at the trends of each year, -- this also tells us the months.
+- This also shows us the most performing month of each year, i saved the pictures sha.
+
+- Next, is the top cities, showing us Sao Paulo as the city with the most purchases, followed by Rio de Janeiro.
+- Next, top products, showing us stuff like health products are the hot goods,
+- the most purchased.
